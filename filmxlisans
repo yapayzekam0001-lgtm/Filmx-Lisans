@@ -1,5 +1,5 @@
 {
-  "ozgur": { "aktif": true,  "bitis_zamani": "2027-01-31 23:59", "sifre": "14531453", "kullanici_sayisi": 1, "bilgisayarlar": [c3d7950ae4db6a06cae5159645a67836ae07f781ed745b8d43ec89d2cdb9bcc7] },
+  "ozgur": { "aktif": true,  "bitis_zamani": "2027-01-31 23:59", "sifre": "14531453", "kullanici_sayisi": 1, "bilgisayarlar": ["c3d7950ae4db6a06cae5159645a67836ae07f781ed745b8d43ec89d2cdb9bcc7"] },
   "kullanici02": { "aktif": true,  "bitis_zamani": "2027-03-31 23:59", "sifre": "Tn73xwLe", "kullanici_sayisi": 1, "bilgisayarlar": [] },
   "kullanici03": { "aktif": true,  "bitis_zamani": "2027-06-30 23:59", "sifre": "Rb29hcVu", "kullanici_sayisi": 1, "bilgisayarlar": [] },
   "kullanici04": { "aktif": true,  "bitis_zamani": "2027-09-30 23:59", "sifre": "Ym65pdSo", "kullanici_sayisi": 1, "bilgisayarlar": [] },
